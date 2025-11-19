@@ -1,0 +1,283 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0077ff, #001f3f);
+  color: #fff;
+}
+
+.learn-btn {
+  display: inline-block;
+  padding: 10px 10px;
+  background: linear-gradient(90deg, #0077ff, #00aaff);
+  color: #fff;
+  border-radius: 50px;
+  text-decoration: none;
+  text-align: center;
+}
+
+/* Navbar */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background: rgba(0,0,0,0.7);
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+.logo span {
+  color: #00aaff;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s;
+}
+nav ul li a:hover {
+  color: #00aaff;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 50px 80px;
+  min-height: 90vh;
+  background: linear-gradient(120deg, #0f2027, #203a43, #2c5364);
+}
+
+.hero-left {
+  flex: 1;
+  padding-right: 30px;
+}
+
+.hero-left h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+.hero-left span {
+  color: #00aaff;
+}
+
+.hero-left p {
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  color: #bbb;
+}
+
+/* Form */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 280px;
+}
+form input {
+  padding: 10px;
+  border: none;
+  border-radius: 25px;
+  outline: none;
+}
+form button {
+  padding: 10px;
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(90deg, #00aaff, #0077ff);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+form button:hover {
+  background: linear-gradient(90deg, #0077ff, #00aaff);
+}
+
+.hero-left small {
+  display: block;
+  margin-top: 15px;
+  font-size: 12px;
+  color: #aaa;
+}
+
+/* Hero Right Image */
+.hero-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.image-container {
+  position: relative;
+  width: 350px;
+  height: 450px;
+  border-radius: 40% 60% 50% 50% / 40% 50% 60% 60%;
+  overflow: hidden;
+  background: linear-gradient(120deg, #00aaff, #0077ff);
+}
+.image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+/* ========================================
+   🆕 MOBILE RESPONSIVE CODE
+   ======================================== */
+
+/* Hamburger Menu Icon (hidden on desktop) */
+.menu-toggle {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 5px;
+  z-index: 1001;
+}
+
+.menu-toggle span {
+  width: 25px;
+  height: 3px;
+  background: white;
+  transition: 0.3s;
+  border-radius: 2px;
+}
+
+/* Tablet screens */
+@media (max-width: 900px) {
+  header {
+    padding: 15px 30px;
+  }
+
+  .hero {
+    flex-direction: column;
+    padding: 40px 30px;
+    text-align: center;
+  }
+
+  .hero-left {
+    padding-right: 0;
+    margin-bottom: 30px;
+  }
+
+  .hero-left h2 {
+    font-size: 32px;
+  }
+
+  .image-container {
+    width: 300px;
+    height: 380px;
+  }
+}
+
+/* Mobile phones */
+@media (max-width: 768px) {
+  /* Show hamburger menu */
+  .menu-toggle {
+    display: flex;
+  }
+
+  /* Hide and prepare menu for slide-in */
+  nav ul {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    height: 100vh;
+    width: 70%;
+    background: rgba(0, 0, 0, 0.95);
+    flex-direction: column;
+    padding: 80px 30px;
+    gap: 20px;
+    transition: right 0.4s ease;
+    z-index: 1000;
+  }
+
+  /* Show menu when active */
+  nav ul.active {
+    right: 0;
+  }
+
+  nav ul li a {
+    font-size: 18px;
+  }
+
+  /* Animate hamburger to X */
+  .menu-toggle.active span:nth-child(1) {
+    transform: rotate(45deg) translate(8px, 8px);
+  }
+
+  .menu-toggle.active span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .menu-toggle.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(7px, -7px);
+  }
+
+  header {
+    padding: 15px 20px;
+  }
+
+  .logo {
+    font-size: 18px;
+  }
+
+  .hero {
+    padding: 30px 20px;
+    min-height: auto;
+  }
+
+  .hero-left h2 {
+    font-size: 28px;
+  }
+
+  .hero-left p {
+    font-size: 14px;
+  }
+
+  form {
+    max-width: 100%;
+  }
+
+  form button {
+    font-size: 14px;
+  }
+
+  .image-container {
+    width: 250px;
+    height: 320px;
+  }
+}
+
+/* Small phones */
+@media (max-width: 480px) {
+  .logo {
+    font-size: 16px;
+  }
+
+  .hero-left h2 {
+    font-size: 24px;
+  }
+
+  .image-container {
+    width: 220px;
+    height: 280px;
+  }
+}
