@@ -1,0 +1,143 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0077ff, #001f3f);
+  color: #fff;
+}
+
+/* Navbar */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background: rgba(0,0,0,0.7);
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+.logo span {
+  color: #00aaff;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s;
+}
+nav ul li a:hover {
+  color: #00aaff;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 50px 80px;
+  min-height: 90vh;
+  background: linear-gradient(120deg, #0f2027, #203a43, #2c5364);
+}
+
+.hero-left {
+  flex: 1;
+  padding-right: 30px;
+}
+
+.hero-left h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+.hero-left span {
+  color: #00aaff;
+}
+
+.hero-left p {
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  color: #bbb;
+}
+
+/* Form */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 280px;
+}
+form input {
+  padding: 10px;
+  border: none;
+  border-radius: 25px;
+  outline: none;
+}
+form button {
+  padding: 10px;
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(90deg, #00aaff, #0077ff);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+form button:hover {
+  background: linear-gradient(90deg, #0077ff, #00aaff);
+}
+
+.hero-left small {
+  display: block;
+  margin-top: 15px;
+  font-size: 12px;
+  color: #aaa;
+}
+
+/* Hero Right Image */
+.hero-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.image-container {
+  position: relative;
+  width: 350px;
+  height: 450px;
+  border-radius: 40% 60% 50% 50% / 40% 50% 60% 60%;
+  overflow: hidden;
+  background: linear-gradient(120deg, #00aaff, #0077ff);
+}
+.image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+  .hero-left {
+    padding: 0;
+  }
+  .hero-right {
+    margin-top: 30px;
+  }
+}

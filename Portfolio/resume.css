@@ -1,0 +1,108 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: #0c3b47;
+  color: white;
+}
+
+/* NAVBAR */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background: #082833;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.logo span {
+  color: #1da1f2;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+nav a.active {
+  color: #1da1f2;
+}
+
+/* Resume Section */
+.resume-section {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+  padding: 40px 0;
+}
+
+.resume-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.resume-header h1 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.download-btn {
+  background: #1da1f2;
+  padding: 12px 20px;
+  border-radius: 5px;
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  display: inline-block;
+  margin-top: 15px;
+}
+
+.download-btn:hover {
+  background: #147bb7;
+}
+
+/* Grid Boxes */
+.resume-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+}
+
+.resume-box {
+  background: #0f4653;
+  padding: 25px;
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.resume-box:hover {
+  transform: translateY(-5px);
+}
+
+.resume-box h2 {
+  color: #1da1f2;
+  margin-bottom: 15px;
+}
+
+.resume-box ul {
+  padding-left: 20px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+  background: #082833;
+}
